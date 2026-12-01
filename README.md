@@ -12,7 +12,7 @@
 <img height="30" src="https://img.shields.io/badge/JavaScript-161A2C?style=for-the-badge&logo=javascript&logoColor=C4A464" alt="JavaScript" />
 <img height="30" src="https://img.shields.io/badge/TypeScript-161A2C?style=for-the-badge&logo=typescript&logoColor=C4A464" alt="TypeScript" />
 <img height="30" src="https://img.shields.io/badge/HTML5-161A2C?style=for-the-badge&logo=html5&logoColor=C4A464" alt="HTML5" />
-<img height="30" src="https://img.shields.io/badge/CSS3-161A2C?style=for-the-badge&logo=css3&logoColor=C4A464" alt="CSS3" />
+<img height="30" src="https://img.shields.io/badge/CSS3-161A2C?style=for-the-badge&logo=css&logoColor=C4A464" alt="CSS3" />
 <br/><br/>
 </td>
 <td align="center" width="50%" valign="top">
