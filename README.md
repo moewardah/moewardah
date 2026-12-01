@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mohammed Wardah, frontend developer" width="100%" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/banner.svg" alt="Mohammed Wardah, frontend developer" width="100%" />
 
 <br/>
 
 *Self-taught and building for the web, interfaces first and now the whole stack.*
 *I like knowing why something works before I rely on it.*
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/divider.svg" alt="" width="100%" />
 
-<img src="assets/h-now.svg" alt="Currently learning" width="640" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/h-now.svg" alt="Currently learning" width="640" />
 
 Next.js &nbsp;·&nbsp; web security &nbsp;·&nbsp; system design
 
-<img src="assets/h-stack.svg" alt="Stack" width="640" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/h-stack.svg" alt="Stack" width="640" />
 
 **Languages**<br/>
 ![JavaScript](https://img.shields.io/badge/JavaScript-161A2C?style=flat-square&logo=javascript&logoColor=C4A464)
@@ -46,7 +46,7 @@ Next.js &nbsp;·&nbsp; web security &nbsp;·&nbsp; system design
 ![Docker](https://img.shields.io/badge/Docker-161A2C?style=flat-square&logo=docker&logoColor=C4A464)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-161A2C?style=flat-square&logo=anthropic&logoColor=C4A464)
 
-<img src="assets/h-craft.svg" alt="What I know" width="640" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/h-craft.svg" alt="What I know" width="640" />
 
 </div>
 
@@ -58,7 +58,7 @@ Next.js &nbsp;·&nbsp; web security &nbsp;·&nbsp; system design
 
 <div align="center">
 
-<img src="assets/h-work.svg" alt="Projects" width="640" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/h-work.svg" alt="Projects" width="640" />
 
 | Project | What it is |
 | :-- | :-- |
@@ -69,11 +69,11 @@ Next.js &nbsp;·&nbsp; web security &nbsp;·&nbsp; system design
 | [**Digit-Recognition**](https://github.com/moewardah/Digit-Recognition) | Handwritten digit recognition |
 | [**Movie-Recommendation**](https://github.com/moewardah/Movie-Recommendation) | Movie recommender |
 
-<img src="assets/h-stats.svg" alt="On GitHub" width="640" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/h-stats.svg" alt="On GitHub" width="640" />
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=moewardah&show_icons=true&hide_border=false&border_color=C4A464&bg_color=0F1222&title_color=C4A464&icon_color=A3243A&text_color=EDE3CB" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moewardah&layout=compact&hide_border=false&border_color=C4A464&bg_color=0F1222&title_color=C4A464&text_color=EDE3CB" />
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/divider.svg" alt="" width="100%" />
 
 </div>
