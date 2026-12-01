@@ -8,8 +8,6 @@
 
 <br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=moewardah&color=b026ff&style=for-the-badge&label=PROFILE+VIEWS)
-
 </div>
 
 ---
