@@ -27,12 +27,14 @@
 <img height="30" src="https://img.shields.io/badge/React-161A2C?style=for-the-badge&logo=react&logoColor=C4A464" alt="React" />
 <img height="30" src="https://img.shields.io/badge/Next.js-161A2C?style=for-the-badge&logo=nextdotjs&logoColor=C4A464" alt="Next.js" />
 <img height="30" src="https://img.shields.io/badge/Vite-161A2C?style=for-the-badge&logo=vite&logoColor=C4A464" alt="Vite" />
+<img height="30" src="https://img.shields.io/badge/PWA-161A2C?style=for-the-badge&logo=pwa&logoColor=C4A464" alt="PWA" />
 <br/><br/>
 <br/>
 <img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-tools.svg" alt="Tools" width="100%" /><br/><br/>
 <img height="30" src="https://img.shields.io/badge/Git-161A2C?style=for-the-badge&logo=git&logoColor=C4A464" alt="Git" />
 <img height="30" src="https://img.shields.io/badge/GitHub-161A2C?style=for-the-badge&logo=github&logoColor=C4A464" alt="GitHub" />
 <img height="30" src="https://img.shields.io/badge/Docker-161A2C?style=for-the-badge&logo=docker&logoColor=C4A464" alt="Docker" />
+<img height="30" src="https://img.shields.io/badge/Nginx-161A2C?style=for-the-badge&logo=nginx&logoColor=C4A464" alt="Nginx" />
 <img height="30" src="https://img.shields.io/badge/Claude_Code-161A2C?style=for-the-badge&logo=anthropic&logoColor=C4A464" alt="Claude Code" />
 <br/><br/>
 </td>
