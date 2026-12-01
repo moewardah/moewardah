@@ -31,6 +31,7 @@
 <img height="30" src="https://img.shields.io/badge/Node.js-161A2C?style=for-the-badge&logo=nodedotjs&logoColor=C4A464" alt="Node.js" />
 <img height="30" src="https://img.shields.io/badge/Express-161A2C?style=for-the-badge&logo=express&logoColor=C4A464" alt="Express" />
 <img height="30" src="https://img.shields.io/badge/Prisma-161A2C?style=for-the-badge&logo=prisma&logoColor=C4A464" alt="Prisma" />
+<img height="30" src="https://img.shields.io/badge/PostgreSQL-161A2C?style=for-the-badge&logo=postgresql&logoColor=C4A464" alt="PostgreSQL" />
 <img height="30" src="https://img.shields.io/badge/SQLite-161A2C?style=for-the-badge&logo=sqlite&logoColor=C4A464" alt="SQLite" />
 <img height="30" src="https://img.shields.io/badge/Supabase-161A2C?style=for-the-badge&logo=supabase&logoColor=C4A464" alt="Supabase" />
 <br/><br/>
