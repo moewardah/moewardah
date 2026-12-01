@@ -8,6 +8,7 @@
 <tr></tr>
 <tr>
 <td align="center" width="50%" valign="top">
+<br/>
 <img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-lang.svg" alt="Languages" width="100%" /><br/><br/>
 <img height="30" src="https://img.shields.io/badge/JavaScript-161A2C?style=for-the-badge&logo=javascript&logoColor=C4A464" alt="JavaScript" />
 <img height="30" src="https://img.shields.io/badge/TypeScript-161A2C?style=for-the-badge&logo=typescript&logoColor=C4A464" alt="TypeScript" />
@@ -16,6 +17,7 @@
 <br/><br/>
 </td>
 <td align="center" width="50%" valign="top">
+<br/>
 <img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-front.svg" alt="Frontend" width="100%" /><br/><br/>
 <img height="30" src="https://img.shields.io/badge/React-161A2C?style=for-the-badge&logo=react&logoColor=C4A464" alt="React" />
 <img height="30" src="https://img.shields.io/badge/Next.js-161A2C?style=for-the-badge&logo=nextdotjs&logoColor=C4A464" alt="Next.js" />
@@ -27,6 +29,7 @@
 <tr></tr>
 <tr>
 <td align="center" width="50%" valign="top">
+<br/>
 <img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-back.svg" alt="Backend and data" width="100%" /><br/><br/>
 <img height="30" src="https://img.shields.io/badge/Node.js-161A2C?style=for-the-badge&logo=nodedotjs&logoColor=C4A464" alt="Node.js" />
 <img height="30" src="https://img.shields.io/badge/Express-161A2C?style=for-the-badge&logo=express&logoColor=C4A464" alt="Express" />
@@ -37,6 +40,7 @@
 <br/><br/>
 </td>
 <td align="center" width="50%" valign="top">
+<br/>
 <img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-tools.svg" alt="Tools" width="100%" /><br/><br/>
 <img height="30" src="https://img.shields.io/badge/Git-161A2C?style=for-the-badge&logo=git&logoColor=C4A464" alt="Git" />
 <img height="30" src="https://img.shields.io/badge/GitHub-161A2C?style=for-the-badge&logo=github&logoColor=C4A464" alt="GitHub" />
