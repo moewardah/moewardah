@@ -42,6 +42,7 @@
 <img height="30" src="https://img.shields.io/badge/GitHub-161A2C?style=for-the-badge&logo=github&logoColor=C4A464" alt="GitHub" />
 <img height="30" src="https://img.shields.io/badge/Docker-161A2C?style=for-the-badge&logo=docker&logoColor=C4A464" alt="Docker" />
 <img height="30" src="https://img.shields.io/badge/Nginx-161A2C?style=for-the-badge&logo=nginx&logoColor=C4A464" alt="Nginx" />
+<img height="30" src="https://img.shields.io/badge/Linux-161A2C?style=for-the-badge&logo=linux&logoColor=C4A464" alt="Linux" />
 <img height="30" src="https://img.shields.io/badge/Claude_Code-161A2C?style=for-the-badge&logo=anthropic&logoColor=C4A464" alt="Claude Code" />
 <br/><br/>
 </td>
