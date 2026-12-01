@@ -18,8 +18,6 @@
 <circle cx="805" cy="128" r="210" fill="url(#halo)"/>
 <mask id="cres"><rect width="1200" height="400" fill="#fff"/><circle cx="827" cy="114" r="42" fill="#000"/></mask>
 <circle cx="805" cy="128" r="46" fill="url(#moonf)" mask="url(#cres)"/>
-<circle cx="805" cy="128" r="70" fill="none" stroke="#C4A464" stroke-width=".8" opacity=".45"/>
-<circle cx="805" cy="128" r="92" fill="none" stroke="#C4A464" stroke-width=".5" opacity=".25"/>
 <path d="M0,300 L0,229 L60,210 L120,212 L180,225 L240,219 L300,220 L360,215 L420,211 L480,230 L540,231 L600,210 L660,221 L720,212 L780,232 L840,220 L900,213 L960,226 L1020,207 L1080,209 L1140,231 L1200,231 L1200,300 Z" fill="#232C4A"/>
 <rect x="0" y="170" width="1200" height="130" fill="url(#haze)"/>
 <path d="M0,300 L0,233 L40,233 L80,249 L120,248 L160,235 L200,237 L240,238 L280,244 L320,239 L360,239 L400,240 L440,247 L480,242 L520,243 L560,237 L600,232 L640,233 L680,240 L720,242 L760,245 L800,249 L840,250 L880,242 L920,244 L960,243 L1000,234 L1040,241 L1080,240 L1120,246 L1160,250 L1200,244 L1200,300 Z" fill="#181E36"/>
