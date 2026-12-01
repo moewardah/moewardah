@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/city6.svg" alt="Night city by a river, with falling petals" width="100%" />
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/city7.svg" alt="Night city by a river, with falling petals" width="100%" />
 
 <img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/stack.svg" alt="Stack" width="100%" />
 
