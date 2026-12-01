@@ -13,17 +13,7 @@
 <img height="30" src="https://img.shields.io/badge/HTML5-161A2C?style=for-the-badge&logo=html5&logoColor=C4A464" alt="HTML5" />
 <img height="30" src="https://img.shields.io/badge/CSS3-161A2C?style=for-the-badge&logo=css3&logoColor=C4A464" alt="CSS3" />
 <br/><br/>
-</td>
-<td align="center" width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-front.svg" alt="Frontend" width="100%" /><br/><br/>
-<img height="30" src="https://img.shields.io/badge/React-161A2C?style=for-the-badge&logo=react&logoColor=C4A464" alt="React" />
-<img height="30" src="https://img.shields.io/badge/Next.js-161A2C?style=for-the-badge&logo=nextdotjs&logoColor=C4A464" alt="Next.js" />
-<img height="30" src="https://img.shields.io/badge/Vite-161A2C?style=for-the-badge&logo=vite&logoColor=C4A464" alt="Vite" />
-<br/><br/>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%" valign="top">
+<br/>
 <img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-back.svg" alt="Backend and data" width="100%" /><br/><br/>
 <img height="30" src="https://img.shields.io/badge/Node.js-161A2C?style=for-the-badge&logo=nodedotjs&logoColor=C4A464" alt="Node.js" />
 <img height="30" src="https://img.shields.io/badge/Express-161A2C?style=for-the-badge&logo=express&logoColor=C4A464" alt="Express" />
@@ -33,6 +23,12 @@
 <br/><br/>
 </td>
 <td align="center" width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-front.svg" alt="Frontend" width="100%" /><br/><br/>
+<img height="30" src="https://img.shields.io/badge/React-161A2C?style=for-the-badge&logo=react&logoColor=C4A464" alt="React" />
+<img height="30" src="https://img.shields.io/badge/Next.js-161A2C?style=for-the-badge&logo=nextdotjs&logoColor=C4A464" alt="Next.js" />
+<img height="30" src="https://img.shields.io/badge/Vite-161A2C?style=for-the-badge&logo=vite&logoColor=C4A464" alt="Vite" />
+<br/><br/>
+<br/>
 <img src="https://raw.githubusercontent.com/moewardah/moewardah/main/assets/l-tools.svg" alt="Tools" width="100%" /><br/><br/>
 <img height="30" src="https://img.shields.io/badge/Git-161A2C?style=for-the-badge&logo=git&logoColor=C4A464" alt="Git" />
 <img height="30" src="https://img.shields.io/badge/GitHub-161A2C?style=for-the-badge&logo=github&logoColor=C4A464" alt="GitHub" />
