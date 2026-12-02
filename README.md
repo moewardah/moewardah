@@ -21,6 +21,7 @@
 <img height="30" src="https://img.shields.io/badge/Next.js-161A2C?style=for-the-badge&logo=nextdotjs&logoColor=C4A464" alt="Next.js" />
 <img height="30" src="https://img.shields.io/badge/Vite-161A2C?style=for-the-badge&logo=vite&logoColor=C4A464" alt="Vite" />
 <img height="30" src="https://img.shields.io/badge/PWA-161A2C?style=for-the-badge&logo=pwa&logoColor=C4A464" alt="PWA" />
+<img height="30" src="https://img.shields.io/badge/Capacitor-161A2C?style=for-the-badge&logo=capacitor&logoColor=C4A464" alt="Capacitor" />
 <br/><br/>
 </td>
 </tr>
